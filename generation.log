@@ -41,8 +41,6 @@ WARNING:root:Route has non-matching ways: https://osm.org/relation/10460167
 WARNING:root:  Problem at: https://osm.org/way/755492723
 WARNING:root:Route has non-matching ways: https://osm.org/relation/10466723
 WARNING:root:  Problem at: https://osm.org/way/755492723
-WARNING:root:Route has non-matching ways: https://osm.org/relation/10466724
-WARNING:root:  Problem at: https://osm.org/way/755326322
 WARNING:root:Route has non-matching ways: https://osm.org/relation/10535102
 WARNING:root:  Problem at: https://osm.org/way/617828985
 WARNING:root:Route has non-matching ways: https://osm.org/relation/10468433
@@ -63,8 +61,6 @@ WARNING:root:Route has non-matching ways: https://osm.org/relation/10468434
 WARNING:root:  Problem at: https://osm.org/way/758229070
 WARNING:root:Route has non-matching ways: https://osm.org/relation/10541370
 WARNING:root:  Problem at: https://osm.org/way/755492723
-WARNING:root:Route has non-matching ways: https://osm.org/relation/10541369
-WARNING:root:  Problem at: https://osm.org/way/162844956
 WARNING:root:Route has non-matching ways: https://osm.org/relation/10541999
 WARNING:root:  Problem at: https://osm.org/way/757910205
 WARNING:root:Route has non-matching ways: https://osm.org/relation/10542000
@@ -85,8 +81,6 @@ WARNING:root:Route has non-matching ways: https://osm.org/relation/10551228
 WARNING:root:  Problem at: https://osm.org/way/565777189
 WARNING:root:Route has non-matching ways: https://osm.org/relation/10551604
 WARNING:root:  Problem at: https://osm.org/way/755492732
-WARNING:root:Route has non-matching ways: https://osm.org/relation/15487613
-WARNING:root:  Problem at: https://osm.org/way/162844956
 WARNING:root:Route has non-matching ways: https://osm.org/relation/15487437
 WARNING:root:  Problem at: https://osm.org/way/755492723
 WARNING:root:Route has non-matching ways: https://osm.org/relation/10715392
@@ -163,8 +157,6 @@ WARNING:root:Route has non-matching ways: https://osm.org/relation/15902170
 WARNING:root:  Problem at: https://osm.org/way/104694300
 WARNING:root:Route has non-matching ways: https://osm.org/relation/15902169
 WARNING:root:  Problem at: https://osm.org/way/62177815
-WARNING:root:Route has non-matching ways: https://osm.org/relation/15902319
-WARNING:root:  Problem at: https://osm.org/way/162844956
 WARNING:root:Route has non-matching ways: https://osm.org/relation/15902320
 WARNING:root:  Problem at: https://osm.org/way/755492723
 WARNING:root:Route has non-matching ways: https://osm.org/relation/15904809
@@ -269,8 +261,6 @@ WARNING:root:Route has non-matching ways: https://osm.org/relation/16068005
 WARNING:root:  Problem at: https://osm.org/way/1175598879
 WARNING:root:Route has non-matching ways: https://osm.org/relation/16068006
 WARNING:root:  Problem at: https://osm.org/way/755492723
-WARNING:root:Route has non-matching ways: https://osm.org/relation/16068913
-WARNING:root:  Problem at: https://osm.org/way/162844956
 WARNING:root:Route has non-matching ways: https://osm.org/relation/16068914
 WARNING:root:  Problem at: https://osm.org/way/755492723
 WARNING:root:Route has non-matching ways: https://osm.org/relation/16069112
@@ -855,7 +845,7 @@ WARNING:root:OSM stop area has only one platform and can't be used as a GTFS sta
 WARNING:root: https://osm.org/relation/10578291
 WARNING:root:OSM stop area has only one platform and can't be used as a GTFS station:
 WARNING:root: https://osm.org/relation/10354869
-INFO:root:* Found alternative stop name: no name - https://osm.org/node/6728583386
+INFO:root:* Found alternative stop name: ኪያብ ካፌና ሬስቶራንት - https://osm.org/node/6728583386
 INFO:root:* Found alternative stop name: የቱሪስት መረጃ እና አስጐብነኚ - https://osm.org/node/10886281953
 INFO:root:* Found alternative stop name: የቱሪስት መረጃ እና አስጐብነኚ - https://osm.org/node/10886281998
 INFO:root:Agency creator: Default
@@ -948,7 +938,7 @@ INFO:root:Added stop: Stadium - https://osm.org/node/5736089088
 INFO:root:Added stop: Mebrathail - https://osm.org/node/6251054285
 INFO:root:Added stop: Asko - https://osm.org/node/6307600909
 INFO:root:Added stop: Bole Printing Press - https://osm.org/node/6373574986
-INFO:root:Added stop: no name - https://osm.org/node/6728583386
+INFO:root:Added stop: ኪያብ ካፌና ሬስቶራንት - https://osm.org/node/6728583386
 INFO:root:Added stop: Kebede Wessene Rd. - https://osm.org/node/6798927886
 INFO:root:Added stop: Mexico - https://osm.org/node/6814022390
 INFO:root:Added stop: Mebrat Condominium - https://osm.org/node/6967142984

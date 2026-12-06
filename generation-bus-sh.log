@@ -29,8 +29,6 @@ WARNING:root:Route has non-matching ways: https://osm.org/relation/10460167
 WARNING:root:  Problem at: https://osm.org/way/755492723
 WARNING:root:Route has non-matching ways: https://osm.org/relation/10466723
 WARNING:root:  Problem at: https://osm.org/way/755492723
-WARNING:root:Route has non-matching ways: https://osm.org/relation/10466724
-WARNING:root:  Problem at: https://osm.org/way/755326322
 WARNING:root:Route has non-matching ways: https://osm.org/relation/10535102
 WARNING:root:  Problem at: https://osm.org/way/617828985
 WARNING:root:Route has non-matching ways: https://osm.org/relation/10468433
@@ -51,8 +49,6 @@ WARNING:root:Route has non-matching ways: https://osm.org/relation/10468434
 WARNING:root:  Problem at: https://osm.org/way/758229070
 WARNING:root:Route has non-matching ways: https://osm.org/relation/10541370
 WARNING:root:  Problem at: https://osm.org/way/755492723
-WARNING:root:Route has non-matching ways: https://osm.org/relation/10541369
-WARNING:root:  Problem at: https://osm.org/way/162844956
 WARNING:root:Route has non-matching ways: https://osm.org/relation/10541999
 WARNING:root:  Problem at: https://osm.org/way/757910205
 WARNING:root:Route has non-matching ways: https://osm.org/relation/10542000
